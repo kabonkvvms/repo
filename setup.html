@@ -47,7 +47,16 @@ ffmpeg -version</code></pre>
   </ol>
   <p>To switch services, press <strong>Ctrl+C</strong> in the launcher or close the dedicated Edge window. Reopen the launcher and choose the other service.</p>
 
-  <h2 id="iphone">3. Install the iPhone app</h2>
+  <h2 id="wii">3. Listen on an original Wii</h2>
+  <p>The Wii Internet Channel cannot play this stream. Wii listening requires the homebrew media player <a href="https://oscwii.org/library/app/wiimc"><strong>WiiMC</strong></a>, installed separately. Music Bridge provides a live MP3 stream at 128 kbps.</p>
+  <ol>
+    <li>Install WiiMC on the Wii and connect the Wii and PC to the same local network.</li>
+    <li>While Music Bridge is running, open its printed local address on the PC and click <strong>Download WiiMC setup file</strong>.</li>
+    <li>Back up <code>apps/wiimc/onlinemedia.xml</code> on the Wii SD card. Add the downloaded file’s <code>&lt;folder name="Music Bridge"&gt;...&lt;/folder&gt;</code> inside the existing <code>&lt;file&gt;</code> element, before <code>&lt;/file&gt;</code>. Save the file.</li>
+    <li>In WiiMC, open <strong>Online Media → Music Bridge → Listen to Music Bridge</strong>. Choose or change songs on the Windows PC.</li>
+  </ol>
+
+  <h2 id="iphone">4. Install the iPhone app</h2>
   <ol>
     <li>On the jailbroken iPhone running iOS 6, open <strong>Cydia → Manage → Sources → Edit → Add</strong>.</li>
     <li>Add <a href="https://kabonkvvms.github.io/repo/">https://kabonkvvms.github.io/repo/</a>. If the source is already listed, refresh it.</li>
@@ -55,7 +64,7 @@ ffmpeg -version</code></pre>
     <li>Open the app and enter the full playback address from the Windows launcher under <strong>Settings</strong>. Tap <strong>Done</strong> on the keyboard.</li>
   </ol>
 
-  <h2>4. Listen and control playback</h2>
+  <h2>5. Listen and control playback</h2>
   <ul>
     <li><strong>Listen on iPhone</strong> starts automatically when you open the app with a saved bridge address. Use the Home button to stop or start listening. <strong>Play</strong> controls Edge and can resume the current song or replay a recent one.</li>
     <li>In <strong>Search</strong>, choose <strong>Songs</strong>, <strong>Albums</strong>, or <strong>Artists</strong>. Tap an album for its cover, artist, track list, and Play/Pause button. Starting an album song continues in album order. Artist results open their tracks. Use <strong>Library</strong> for playlists and a horizontal Recently Played row with up to 15 tracks. Tap a playlist to view its tracks and use <strong>Play/Pause</strong>.</li>
