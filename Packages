@@ -31,16 +31,17 @@ SHA256: 57f183edca2af6e134e5f3e60e7821bd013879afb9e4262bc2d86e2a007eb4d0
 
 Package: net.local.quietvoicemail
 Name: Quiet Voicemail
-Version: 1.0.0
-Architecture: iphoneos-arm
 Description: Suppresses recognizable voicemail alerts and indicators on iOS 6.
 Maintainer: Declan Jones
 Author: Declan Jones
 Section: Tweaks
 Depends: firmware (>= 6.0), firmware (<< 7.0), mobilesubstrate
-Filename: ./debs/net.local.quietvoicemail_1.0.0_iphoneos-arm.deb
-Size: 4182
-MD5sum: a45e5018b05344870ecfb3754bb567fd
-SHA1: 91421099eb9fd14a24642b3690af15192ca266c6
-SHA256: d9c969554dee619f6d3b20d649ed8a361c9abe290407b1adcedda43bcfc1dc4b
+Architecture: iphoneos-arm
+Version: 1.0.1
+Installed-Size: 56
+Filename: ./debs/net.local.quietvoicemail_1.0.1_iphoneos-arm.deb
+Size: 4498
+MD5sum: 641e86e81b25dc6b39824199410cf1e7
+SHA1: 0d1b73a521a249a675b160c905db6de2414209dd
+SHA256: 09a7ad5ad5b27007480342bacce3b9848960366723aca9685e722389d2fe6ae5
 
