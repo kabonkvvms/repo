@@ -66,20 +66,21 @@ ffmpeg -version</code></pre>
 
   <h2>5. Listen and control playback</h2>
   <ul>
-    <li><strong>Listen on iPhone</strong> starts automatically when you open the app with a saved bridge address. Use the Home button to stop or start listening. <strong>Play</strong> controls Edge and can resume the current song or replay a recent one.</li>
+    <li><strong>Listen on iPhone</strong> starts automatically when you open the app with a saved bridge address. Use Settings → Listen on iPhone automatically to turn listening off or on. <strong>Play</strong> controls Edge and can resume the current song or replay a recent one.</li>
     <li>In <strong>Search</strong>, choose <strong>Songs</strong>, <strong>Albums</strong>, or <strong>Artists</strong>. Tap an album for its cover, artist, track list, and Play/Pause button. Starting an album song continues in album order. Artist results open their tracks. Use <strong>Library</strong> for playlists and a horizontal Recently Played row with up to 15 tracks. Tap a playlist to view its tracks and use <strong>Play/Pause</strong>.</li>
     <li>Tap the song-info bar to open <strong>Now Playing</strong>. Drag the progress bar to seek when the Windows player supports it.</li>
     <li>In <strong>Settings → Theme</strong>, <strong>Auto</strong> uses orange for Apple Music, green for Spotify, and blue for Amazon Music. Choose a Home Screen icon in <strong>WinterBoard → Select Themes</strong> and respring to apply it and its matching label.</li>
   </ul>
 
+  <p>For synced lyrics, enable <strong>Settings → Online synced lyrics</strong>, then open Now Playing and tap <strong>Lyrics</strong>. This sends the track title, artist, album and duration to LRCLIB. Availability varies by track.</p>
   <h2>Troubleshooting</h2>
   <ul>
     <li><strong>The app can’t connect.</strong> Match the full playback address from the launcher, including its code. Confirm both devices are on the same local network.</li>
-    <li><strong>Track info updates but the iPhone is silent.</strong> Check that <strong>Listen on iPhone</strong> is active and Edge’s output matches the launcher’s <strong>Capturing</strong> line.</li>
+    <li><strong>Track info updates but the iPhone is silent.</strong> Check that <strong>Settings → Listen on iPhone automatically</strong> is enabled and Edge’s output matches the launcher’s <strong>Capturing</strong> line.</li>
     <li><strong>The bridge can’t find the virtual output.</strong> Check that VB-CABLE is installed and that any requested restart has finished.</li>
     <li><strong>The app shows the wrong service or port 8096 is busy.</strong> Close older bridge and dedicated Edge windows, then start one launcher.</li>
     <li><strong>Search or Library won’t load.</strong> Restart the Windows launcher, check the sign-in in the dedicated Edge window, and refresh the Library on the iPhone.</li>
-    <li><strong>The audio stutters.</strong> Stop listening, select <strong>Settings → Playback mode → Standard</strong>, and start listening again. Standard buffers longer.</li>
+    <li><strong>The audio stutters.</strong> Low latency mode now increases its buffer after interruptions. If stuttering continues, select <strong>Settings → Playback mode → Standard</strong> for a longer buffer.</li>
   </ul>
 </main>
 </html>
