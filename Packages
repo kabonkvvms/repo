@@ -6,13 +6,13 @@ Author: Declan Jones
 Section: Multimedia
 Depends: firmware (>= 6.0), net.local.musicbridge.icons (>= 1.1.3)
 Architecture: iphoneos-arm
-Version: 1.8.18
-Installed-Size: 172
-Filename: ./debs/net.local.musicbridge_1.8.18_iphoneos-arm.deb
-Size: 76144
-MD5sum: 85904dda7d0be6f3b070727935725030
-SHA1: 9991efac957ec42066069c7c759fdbe3a04ba3f9
-SHA256: 894b6a1314739a5a8f9bd8ac67e0dd29ffffb432c29e78add46cfecef9263b5d
+Version: 1.8.19
+Installed-Size: 188
+Filename: ./debs/net.local.musicbridge_1.8.19_iphoneos-arm.deb
+Size: 80732
+MD5sum: 2a690fcb4712405adac26c48a9f3653a
+SHA1: ee50580084c2015c042c184bd250fe7438579e25
+SHA256: dea67cdbf4a75759c01d45182e4529bb694f90bf7512d1f2aa029f99b93fe157
 
 Package: net.local.musicbridge.icons
 Name: Music Bridge Retro Icons
