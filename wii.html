@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Music Bridge Wii Guide</title>
+<style>
+  body { margin: 0; background: #edf3f8; color: #15283b; font: 16px/1.55 Helvetica, Arial, sans-serif; }
+  header { background: #173a60; color: white; padding: 18px 22px; }
+  header a { color: #e3f2ff; }
+  main { max-width: 44em; margin: 0 auto; padding: 12px 22px 32px; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin-top: 24px; }
+  li { margin: 7px 0; }
+  a { color: #174b77; }
+  pre { overflow: auto; background: white; border: 1px solid #c8d8e5; padding: 10px; }
+</style>
+<header>
+  <h1>Music Bridge Wii Guide</h1>
+  <a href="setup.html">Back to setup guide</a>
+</header>
+<main>
+  <h2>Set up WiiMC</h2>
+  <p>The Wii Internet Channel cannot play this stream. Wii listening requires the homebrew media player <a href="https://oscwii.org/library/app/wiimc"><strong>WiiMC</strong></a>, installed separately. Music Bridge provides a live MP3 stream at 128 kbps.</p>
+  <ol>
+    <li>Install WiiMC on the Wii and connect the Wii and PC to the same local network.</li>
+    <li>While Music Bridge is running, open its printed local address on the PC and click <strong>Download WiiMC setup file</strong>.</li>
+    <li>Back up <code>apps/wiimc/onlinemedia.xml</code> on the Wii SD card. Add the downloaded file’s <code>&lt;folder name="Music Bridge"&gt;...&lt;/folder&gt;</code> inside the existing <code>&lt;file&gt;</code> element, before <code>&lt;/file&gt;</code>. Save the file.</li>
+    <li>In WiiMC, open <strong>Online Media → Music Bridge → Listen to Music Bridge</strong>. Choose or change songs on the Windows PC.</li>
+  </ol>
+
+  <p>Keep Music Bridge running on the PC while listening. Download a fresh setup file if the PC address or bridge code changes.</p>
+  <p><a href="./">Back to Music Bridge</a></p>
+</main>
+</html>
