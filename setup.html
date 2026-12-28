@@ -23,20 +23,17 @@
   <p>Already set up on Windows? <a href="#iphone">Skip to the iPhone install</a>.</p>
 
   <h2>1. Set up Windows</h2>
-  <p>Install the Windows prerequisites first, then extract Music Bridge and install its Python packages.</p>
+  <p>Install the Windows prerequisites first. Music Bridge installs its Python packages automatically on first launch.</p>
   <ol>
     <li>Install 64-bit Python 3.13. Enable <strong>Add Python to PATH</strong> if the installer offers it. <a href="https://www.python.org/downloads/windows/">Python for Windows</a></li>
     <li>Install Microsoft Edge if it’s missing. <a href="https://www.microsoft.com/edge/download">Microsoft Edge</a></li>
-    <li>Download and extract a Windows build of FFmpeg. Search Windows for <strong>Edit environment variables for your account</strong>, open your user <strong>Path</strong>, and add the folder that contains <code>ffmpeg.exe</code>. Open a new PowerShell window after saving. <a href="https://ffmpeg.org/download.html#build-windows">FFmpeg downloads</a></li>
     <li>Install VB-CABLE. Extract the download, run the installer that matches your Windows architecture as administrator, and choose <strong>Install Driver</strong>. Restart if prompted. Confirm that <strong>CABLE Input (VB-Audio Virtual Cable)</strong> appears in Windows Sound settings. <a href="https://vb-audio.com/Cable/">VB-CABLE download</a></li>
   </ol>
 
   <p><a href="downloads/Music-Bridge-PC.zip"><strong>Download Music Bridge for Windows</strong></a>. Extract the entire ZIP into a folder. Keep all files together, including <strong>Start Music Bridge.cmd</strong>.</p>
-  <p>Open the extracted <strong>Music Bridge PC</strong> folder. Click the File Explorer address bar, type <code>powershell</code>, and press Enter. Run these commands in that window.</p>
-  <pre><code>py -3.13 -m pip install -r requirements.txt
-ffmpeg -version</code></pre>
-  <p>If <code>py</code> is unavailable, use <code>python -m pip install -r requirements.txt</code> and confirm <code>python --version</code> reports Python 3.13. If you just installed Python or FFmpeg, open a new PowerShell window.</p>
-  <p>The PC app creates its private link code on first launch. Continue to step 2 after the commands finish successfully.</p>
+  <p>Continue to step 2. On first launch, the launcher creates a private Python environment and installs the packages in <code>requirements.txt</code>, including Playwright and FFmpeg. This needs an internet connection and may take a few minutes.</p>
+  <p>If package setup fails, double-click the launcher again. To repair the packages, open PowerShell in the extracted folder and run</p>
+  <pre><code>&amp; ".\Start Music Bridge.cmd" --repair</code></pre>
 
   <details id="spotify-api">
     <summary><strong>Want to use Spotify API with the desktop app? Click here.</strong></summary>
