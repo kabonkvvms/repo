@@ -7,14 +7,14 @@ Architectures: iphoneos-arm
 Components: main
 Description: Music Bridge for jailbroken iOS 6 devices
 MD5Sum:
- 8a9acdff523867c9f60a49f33ac47b30 1660 Packages
- f1fdf57a024d6c0e429539308acf0595 781 Packages.gz
- b5e23e21712fde4b3e9db08c79852b4f 892 Packages.bz2
+ ff1ba8fcba3797d3031e0caacfe7d46c 1660 Packages
+ 83970f93b741762de4f124eee1cf8cce 783 Packages.gz
+ 2a9340729e7a0ba355641ebdaa80a99e 893 Packages.bz2
 SHA1:
- 7128ed93cddb90a64c34499b9ac54dc188f26712 1660 Packages
- 2ea872768fc9717892a3554739160e5857c2135b 781 Packages.gz
- d75ab7d3647a11f4674d8eac8fafa17b6ef51831 892 Packages.bz2
+ 7caa73eb9e8eb5c567b21e0c8a2dac612d202618 1660 Packages
+ ad29c755894e8411b73120de601867f398d87511 783 Packages.gz
+ 89801abd636fcb46f570fa6cb786602fa1860070 893 Packages.bz2
 SHA256:
- 07d96b84d13d5a4dbb0f9afbbce7e81fcf43f2c1b4913d193974e63a09634b50 1660 Packages
- d8713726cc069149ed530245334b63fb7ecaa3497cfcc5edb8adaff01e412b15 781 Packages.gz
- ab5d7503ac98896c346e726e8450f05b6e92e5882490806cd61811a4793a0cd9 892 Packages.bz2
+ 114ae6ca6302898d8354b823abc76a1f7eac1c8fdd6a9c1bfee4405ca4a636d1 1660 Packages
+ adefc91241114ddcd5cc3920577fb83ee64e3520d1852ea87248da596c62263e 783 Packages.gz
+ fccdbc8bfe3a14cc9ccf43b681b32c070cc53b7b95fa1b151acbb2fe266bb57d 893 Packages.bz2

@@ -39,11 +39,11 @@ ffmpeg -version</code></pre>
 
   <h2>2. Start the bridge</h2>
   <ol>
-    <li>Double-click <strong>Start Music Bridge.cmd</strong>. Choose <strong>1</strong> for Amazon Music, <strong>2</strong> for Spotify, or <strong>3</strong> for Apple Music. Full Apple Music playback requires an active subscription.</li>
-    <li>Sign in directly in the dedicated Edge window. Play a song so Edge appears in <strong>Windows Settings → System → Sound → Volume mixer</strong>.</li>
-    <li>Set Edge’s output to <strong>CABLE Input</strong> or <strong>Music Bridge</strong>, whichever matches the launcher's <strong>Capturing</strong> line. Keep your normal speakers or headphones as the Windows default.</li>
+    <li>Double-click <strong>Start Music Bridge.cmd</strong>. Choose <strong>1</strong> for Amazon Music, <strong>2</strong> for Spotify Web, <strong>3</strong> for Apple Music, or <strong>4</strong> for Spotify API (desktop).</li>
+    <li>For web modes, sign in in the dedicated Edge window. For Spotify API, create an app in the <a href="https://developer.spotify.com/dashboard">Spotify Developer Dashboard</a>, register <code>http://127.0.0.1:8888/callback</code>, and enter its Client ID when prompted. Authorize in your browser, then select this PC's Spotify device. API playback requires Premium.</li>
+    <li>Play a song so Edge or Spotify appears in <strong>Windows Settings → System → Sound → Volume mixer</strong>. Set its output to <strong>CABLE Input</strong> or <strong>Music Bridge</strong>, matching the launcher's <strong>Capturing</strong> line.</li>
     <li>If Windows Firewall prompts you, allow Python on <strong>Private networks</strong>. Connect the iPhone and PC to the same local network.</li>
-    <li>Copy the full LAN address printed after <strong>Open on iOS Safari</strong>, including port <strong>8096</strong> and the code after it. Leave the launcher and Edge open.</li>
+    <li>Copy the full LAN address printed after <strong>Open on iOS Safari</strong>, including port <strong>8096</strong> and the code after it. Leave the launcher and selected player open.</li>
   </ol>
   <p>To switch services, press <strong>Ctrl+C</strong> in the launcher or close the dedicated Edge window. Reopen the launcher and choose the other service.</p>
 
@@ -72,7 +72,7 @@ ffmpeg -version</code></pre>
     <li>In <strong>Settings → Theme</strong>, <strong>Auto</strong> uses orange for Apple Music, green for Spotify, and blue for Amazon Music. Choose a Home Screen icon in <strong>WinterBoard → Select Themes</strong> and respring to apply it and its matching label.</li>
   </ul>
 
-  <p>For synced lyrics, enable <strong>Settings → Online synced lyrics</strong>, then open Now Playing and tap <strong>Lyrics</strong>. This sends the track title, artist, album and duration to LRCLIB. Availability varies by track.</p>
+  <p>For synced lyrics, enable <strong>Settings → Online synced lyrics</strong>, then scroll down in Now Playing to the lyrics card. Tap the expand icon for the full view. This sends the track title, artist, album and duration to LRCLIB. Availability varies by track.</p>
   <h2>Troubleshooting</h2>
   <ul>
     <li><strong>The app can’t connect.</strong> Match the full playback address from the launcher, including its code. Confirm both devices are on the same local network.</li>
