@@ -37,10 +37,24 @@ ffmpeg -version</code></pre>
     </li>
   </ol>
 
+  <details id="spotify-api">
+    <summary><strong>Want to use Spotify API with the desktop app? Click here.</strong></summary>
+    <p>Spotify Web remains available as option 2. Spotify API uses the installed Spotify desktop app and requires Spotify Premium for playback control.</p>
+    <ol>
+      <li>Install and open Spotify Desktop on your PC. Sign in to the account you want to use.</li>
+      <li>Open the <a href="https://developer.spotify.com/dashboard">Spotify Developer Dashboard</a> and create an app. Add <code>http://127.0.0.1:8888/callback</code> as a redirect URI in its settings. Copy the app's <strong>Client ID</strong>. You do not need the Client Secret.</li>
+      <li>Open <strong>Start Music Bridge.cmd</strong> and choose <strong>4 — Spotify API (desktop)</strong>. Enter the Client ID when prompted and approve the permissions in your browser.</li>
+      <li>Start a track in Spotify Desktop when prompted, then select this PC from the listed Spotify Connect devices.</li>
+      <li>In <strong>Windows Settings → System → Sound → Volume mixer</strong>, set Spotify's output to <strong>Music Bridge</strong> or <strong>CABLE Input</strong>, matching the launcher's <strong>Capturing</strong> line.</li>
+      <li>Leave Spotify Desktop and Music Bridge running. Enter the bridge address in the iPhone app's Settings.</li>
+    </ol>
+    <p>To authorize again or choose another computer, run <code>python .\spotify_api.py</code> from the Music Bridge folder. Authorization is stored locally under <code>%LOCALAPPDATA%\MusicBridge\Spotify</code>; keep that folder private. Spotify may restrict API access based on your developer app's access tier.</p>
+  </details>
+
   <h2>2. Start the bridge</h2>
   <ol>
     <li>Double-click <strong>Start Music Bridge.cmd</strong>. Choose <strong>1</strong> for Amazon Music, <strong>2</strong> for Spotify Web, <strong>3</strong> for Apple Music, or <strong>4</strong> for Spotify API (desktop).</li>
-    <li>For web modes, sign in in the dedicated Edge window. For Spotify API, create an app in the <a href="https://developer.spotify.com/dashboard">Spotify Developer Dashboard</a>, register <code>http://127.0.0.1:8888/callback</code>, and enter its Client ID when prompted. Authorize in your browser, then select this PC's Spotify device. API playback requires Premium.</li>
+    <li>For web modes, sign in in the dedicated Edge window. For option 4, follow the Spotify API steps under <strong>Set up Windows</strong>.</li>
     <li>Play a song so Edge or Spotify appears in <strong>Windows Settings → System → Sound → Volume mixer</strong>. Set its output to <strong>CABLE Input</strong> or <strong>Music Bridge</strong>, matching the launcher's <strong>Capturing</strong> line.</li>
     <li>If Windows Firewall prompts you, allow Python on <strong>Private networks</strong>. Connect the iPhone and PC to the same local network.</li>
     <li>Copy the full LAN address printed after <strong>Open on iOS Safari</strong>, including port <strong>8096</strong> and the code after it. Leave the launcher and selected player open.</li>
